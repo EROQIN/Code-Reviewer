@@ -34,7 +34,7 @@ export const reviewCode = async (code: string, language: string): Promise<string
   try {
     const prompt = createPrompt(code, language);
     const response = await ai.models.generateContent({
-      model: 'gem-2.5-flash',
+      model: 'gemini-2.5-flash',
       contents: prompt,
     });
     
